@@ -1,0 +1,1047 @@
+[
+  {
+    "address": "0xf1c5b6d3622e8fd1aed2d1ec4d1a46cf7edd65a8",
+    "symbol": "CRCL",
+    "name": "Circle Internet Group"
+  },
+  {
+    "address": "0x222e66df7155da393201eda770fdbceb7739d9ae",
+    "symbol": "FIG",
+    "name": "Figma"
+  },
+  {
+    "address": "0x9a886a3dc140965ea07af65b638890aa5f76fcbe",
+    "symbol": "AFRM",
+    "name": "Affirm"
+  },
+  {
+    "address": "0x892baa8bda21677939a9d28c7e69c8d17fa34edd",
+    "symbol": "YMAX",
+    "name": "YieldMax Universe Fund of Option Income ETFs"
+  },
+  {
+    "address": "0xeccd8e7bf85e81379fe4336b7efe4de3a3df8d03",
+    "symbol": "XOM",
+    "name": "Exxon Mobil"
+  },
+  {
+    "address": "0xc5d3837003014482b1bbfdbe00ba9d95710da5c4",
+    "symbol": "VZ",
+    "name": "Verizon"
+  },
+  {
+    "address": "0xd21c4eadc19c27176b5dd7f776914ba9406275b4",
+    "symbol": "VTI",
+    "name": "Vanguard Total Stock Market ETF"
+  },
+  {
+    "address": "0x839169ee6ff6d0f46777d339d3af5f39282e0cee",
+    "symbol": "U",
+    "name": "Unity Software"
+  },
+  {
+    "address": "0x80e5fdd3897f360e10a715d152908187cc1f4c23",
+    "symbol": "SOXS",
+    "name": "Direxion Daily Semiconductor Bear 3X Shares"
+  },
+  {
+    "address": "0xb3e29191046bce2ec1a28ce5c39e4a9998342570",
+    "symbol": "SNAP",
+    "name": "Snap"
+  },
+  {
+    "address": "0x811d8b9e5804aa5e5b357cd50d501ff01ce92750",
+    "symbol": "SGOL",
+    "name": "abrdn Physical Gold Shares ETF"
+  },
+  {
+    "address": "0x913c415dc5f5e3fa6c6bd911904c4ca2f60fd475",
+    "symbol": "QQQM",
+    "name": "Invesco Exchange-Traded Fund Trust II Invesco NASDAQ 100 ETF"
+  },
+  {
+    "address": "0x2baa39d0207bdf76ca2f5c38695480fb732f3062",
+    "symbol": "PFE",
+    "name": "Pfizer"
+  },
+  {
+    "address": "0x3da74293c496524d5614416a5530d5d99dce16bc",
+    "symbol": "QQQ",
+    "name": "Invesco QQQ"
+  },
+  {
+    "address": "0xd52ff5d55101c84015d858624dfeebf29d6cac6e",
+    "symbol": "OXY",
+    "name": "Occidental Petroleum"
+  },
+  {
+    "address": "0xd89c55f374db0076dbb9b205c528bc85def40108",
+    "symbol": "NVD",
+    "name": "GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ETF"
+  },
+  {
+    "address": "0xa94fc52c8c3c61376659c70df8a8782d4168138d",
+    "symbol": "MRVL",
+    "name": "Marvell Technology"
+  },
+  {
+    "address": "0x51a598d841b5cb96140b470bdb076771e9b36e0e",
+    "symbol": "MP",
+    "name": "MP Materials"
+  },
+  {
+    "address": "0x29241281c077476151917174a8d718308a4f5989",
+    "symbol": "MELI",
+    "name": "MercadoLibre"
+  },
+  {
+    "address": "0x56ae7846e90c0b252e1580810aaaf17eeadae27e",
+    "symbol": "KEY",
+    "name": "KeyBank"
+  },
+  {
+    "address": "0x322ea6be57e1a9162e1fcfab40be025da96c6768",
+    "symbol": "GDX",
+    "name": "VanEck Gold Miners ETF"
+  },
+  {
+    "address": "0xa135e0e5caaecc2d61162b776fcde89a417ab709",
+    "symbol": "FAZ",
+    "name": "Direxion Daily Financial Bear ETF"
+  },
+  {
+    "address": "0x53a20d569b121a82ce723fc5a500e621b09754d6",
+    "symbol": "EL",
+    "name": "Estee Lauder"
+  },
+  {
+    "address": "0x29c1e7984973ea56b346c4bd2c24d9cc49536110",
+    "symbol": "DECK",
+    "name": "Deckers Outdoor"
+  },
+  {
+    "address": "0x5349d17bb6bdabe9ffc791540c0dc2b6d6840651",
+    "symbol": "CVNA",
+    "name": "Carvana"
+  },
+  {
+    "address": "0x4b3d6816aa36db0f0745a6dd7c37af107098abde",
+    "symbol": "CRM",
+    "name": "Salesforce"
+  },
+  {
+    "address": "0xa64ec657b24a2f69151c7ff70168724cbba70678",
+    "symbol": "CONL",
+    "name": "GraniteShares ETF Trust GraniteShares 2x Long COIN Daily ETF"
+  },
+  {
+    "address": "0x4e1fb6e39d22ba1a5d32c7e14b24c58d4de65f06",
+    "symbol": "CMG",
+    "name": "Chipotle"
+  },
+  {
+    "address": "0x66b716857c99c85346613bd8620ec3559cd9b9fd",
+    "symbol": "CLSK",
+    "name": "CleanSpark"
+  },
+  {
+    "address": "0x24ca98cc46a9bf6f727e54b00efb26ed8f0a2065",
+    "symbol": "BAC",
+    "name": "Bank of America"
+  },
+  {
+    "address": "0xef3a50b8c6fe69e00b03652eff5efc740e51ede4",
+    "symbol": "APP",
+    "name": "AppLovin"
+  },
+  {
+    "address": "0x98a3adb61b69fd5845f7960697f1a0eb5828d726",
+    "symbol": "AMAT",
+    "name": "Applied Materials"
+  },
+  {
+    "address": "0x6948668bd487f6ada6ae4b67f7627d8364a39ce0",
+    "symbol": "AI",
+    "name": "C3.AI"
+  },
+  {
+    "address": "0x8dc45da9ad424bc00b0c95973c5b35dd11b781ce",
+    "symbol": "AAAU",
+    "name": "Goldman Sachs Physical Gold ETF Shares"
+  },
+  {
+    "address": "0x72808083bbc9bd89affc9574bd8940505ee27eed",
+    "symbol": "VUG",
+    "name": "Vanguard Growth ETF"
+  },
+  {
+    "address": "0x8bf8a2aa715c7d3be214be0cbcc7dc484082260c",
+    "symbol": "TTWO",
+    "name": "Take-Two Interactive Software"
+  },
+  {
+    "address": "0x3df164e85387cac78de1baeb04b004c378a00fe1",
+    "symbol": "TTD",
+    "name": "Trade Desk"
+  },
+  {
+    "address": "0xbde7bf41c3e467a1a84c1eacedff4b078a1f46d3",
+    "symbol": "SOXL",
+    "name": "Direxion Daily Semiconductor Bull ETF"
+  },
+  {
+    "address": "0x1944103cedc4b7de33e5b9d1c47b5f540f0738e3",
+    "symbol": "RWM",
+    "name": "ProShares Short Russell 2000 ETF"
+  },
+  {
+    "address": "0x6a77d0d9916fd1cda5bf5e9dbceec0ae239ff5d1",
+    "symbol": "QCOM",
+    "name": "Qualcomm"
+  },
+  {
+    "address": "0xb017e15951f6b7ef7bc9334904f1e9127d713b5e",
+    "symbol": "PANW",
+    "name": "Palo Alto Networks"
+  },
+  {
+    "address": "0x681e62416f496bd79ff7274eac76657d2842492f",
+    "symbol": "OKTA",
+    "name": "Okta"
+  },
+  {
+    "address": "0x68c1812f0e28cf6fd9f75c560537d01519aa02ee",
+    "symbol": "NVDU",
+    "name": "Direxion Shares ETF Trust Direxion Daily NVDA Bull 2X Shares"
+  },
+  {
+    "address": "0x44f9bce486090d3f3e26768e3ece4c864616526f",
+    "symbol": "MSFT",
+    "name": "Microsoft"
+  },
+  {
+    "address": "0xee06fcfcbd116b97950b3cb702ac9e8f2f244270",
+    "symbol": "JEPQ",
+    "name": "J.P. Morgan Exchange-Traded Fund Trust ETF"
+  },
+  {
+    "address": "0x60ac29454ab2ca3535128c99abbdb06b3ad68537",
+    "symbol": "HIMS",
+    "name": "Hims & Hers Health"
+  },
+  {
+    "address": "0x941d7bcc7aba1a6906128066e02bfb3f352afbfb",
+    "symbol": "GEV",
+    "name": "GE Vernova"
+  },
+  {
+    "address": "0xd296cbfc8fb7a9846c197c8b052962cd03077b5b",
+    "symbol": "CVX",
+    "name": "Chevron"
+  },
+  {
+    "address": "0x3ea29fcd49db5a3fd92fe390c614beaef69b395a",
+    "symbol": "CSCO",
+    "name": "Cisco Systems"
+  },
+  {
+    "address": "0xc3ba1ce9f47905f16b35ac51b5f7e3a0da002bcd",
+    "symbol": "VXX",
+    "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN"
+  },
+  {
+    "address": "0x2723462e2cc79107dd154cf741be6f5f9cce5297",
+    "symbol": "UPRO",
+    "name": "ProShares UltraPro S&P 500 ETF"
+  },
+  {
+    "address": "0x67dfa1c0265603ee0ffdee16379ebe0301f2551c",
+    "symbol": "UAL",
+    "name": "United Airlines"
+  },
+  {
+    "address": "0x56d793f4213352799ba50f41f5fc1b5451ad9cf9",
+    "symbol": "TMF",
+    "name": "Direxion Daily 20+ Year Treasury Bull 3X Shares"
+  },
+  {
+    "address": "0xe7582aa0657a2ddcdeadad74fbf19cdfb0900779",
+    "symbol": "TMDX",
+    "name": "TransMedics Group"
+  },
+  {
+    "address": "0xa59f95cbeb5250ef424e9b34bb2338306bde2218",
+    "symbol": "TGT",
+    "name": "Target"
+  },
+  {
+    "address": "0x441b09eb697e46a72075060697e24610e00911d2",
+    "symbol": "SHOP",
+    "name": "Shopify"
+  },
+  {
+    "address": "0xb425008ffe6186553f101ab36d56b5258ed50bf0",
+    "symbol": "ROOT",
+    "name": "Root"
+  },
+  {
+    "address": "0xd398f1e0666611c1a629f1762239f7d62eacb4af",
+    "symbol": "ROKU",
+    "name": "Roku"
+  },
+  {
+    "address": "0x54138b96669525b8cf562f5766ca51b767402eb8",
+    "symbol": "RIOT",
+    "name": "Riot Platforms"
+  },
+  {
+    "address": "0x25a1cb3feea8da1a43e5d57b11eae0637ea8fc60",
+    "symbol": "OSCR",
+    "name": "Oscar Health"
+  },
+  {
+    "address": "0x60fc7f30d7f952366638d1096ed5bba2b47ea146",
+    "symbol": "ORCL",
+    "name": "Oracle"
+  },
+  {
+    "address": "0x7b21cc7ba273992db7396f43b59fa8105fcde939",
+    "symbol": "OKLO",
+    "name": "Oklo"
+  },
+  {
+    "address": "0xfe056424b97d461302b9127dd701c919c019b13e",
+    "symbol": "INOD",
+    "name": "Innodata"
+  },
+  {
+    "address": "0xc2df68d801c8b90a27e5e599d6bb3a7e9feb891f",
+    "symbol": "ETHA",
+    "name": "iShares Ethereum Trust ETF"
+  },
+  {
+    "address": "0x08ab0ccb04e6ea46cb0ebd3400cbfe1bd2bf5efe",
+    "symbol": "ELF",
+    "name": "e.l.f. Beauty"
+  },
+  {
+    "address": "0x68e3d7eea5f0ce7bb750167d82c7bb9a20bb6b72",
+    "symbol": "DJT",
+    "name": "Trump Media & Technology Group"
+  },
+  {
+    "address": "0x2651c54945205bf43ce6f7d9c354ea2ea151ce65",
+    "symbol": "CLS",
+    "name": "Celestica"
+  },
+  {
+    "address": "0xb0b9b8bd5f84019084e6802fa778d3a601f47db1",
+    "symbol": "CELH",
+    "name": "Celsius"
+  },
+  {
+    "address": "0x811f4a17ac889a64e9dd4b3e53bfb3ad8d3e7a6a",
+    "symbol": "BITO",
+    "name": "ProShares Bitcoin ETF"
+  },
+  {
+    "address": "0xeca8f0cf7478fdc65db60ffe54beb92c5827121e",
+    "symbol": "ALAB",
+    "name": "Astera Labs, Inc."
+  },
+  {
+    "address": "0x3e054b180b177a6d260e2fabd869226f74708a77",
+    "symbol": "AAL",
+    "name": "American Airlines"
+  },
+  {
+    "address": "0x6167f63b185caada2f328d967be973b22bf58858",
+    "symbol": "WDAY",
+    "name": "Workday"
+  },
+  {
+    "address": "0xdddaba31f9301315ee6d122b9907e2a5a69c4d84",
+    "symbol": "VST",
+    "name": "Vistra"
+  },
+  {
+    "address": "0x6d2c9ed4d396c841799140dc06ec07f730d64d91",
+    "symbol": "VRT",
+    "name": "Vertiv"
+  },
+  {
+    "address": "0x90fe2bbdefa8fbcac4ec69552e1d2ed5e5e6082d",
+    "symbol": "VOO",
+    "name": "Vanguard S&P 500 ETF"
+  },
+  {
+    "address": "0x61c6dacb3da6753c2622e4499f6400286076b920",
+    "symbol": "USFR",
+    "name": "WisdomTree Floating Rate Treasury Fund"
+  },
+  {
+    "address": "0x034f5b2b91c5b7c1258c04acf36582d1a13f5819",
+    "symbol": "UBER",
+    "name": "Uber"
+  },
+  {
+    "address": "0xc3c4a1c9496710219777f754483cf9a2fe2eb51e",
+    "symbol": "TZA",
+    "name": "Direxion Daily Small Cap Bear ETF"
+  },
+  {
+    "address": "0xb749adf15446201a53e1d3452cf4cb7abd67dbd9",
+    "symbol": "TSLY",
+    "name": "YieldMax TSLA Option Income Strategy ETF"
+  },
+  {
+    "address": "0xe13802d9677b08d7dddaeca7f22619ebf39c958f",
+    "symbol": "TSLL",
+    "name": "Direxion Shares ETF Trust Direxion Daily TSLA Bull 2X Shares"
+  },
+  {
+    "address": "0xcf983c00b3ef7ec43d9ad2588254bd807d521bd0",
+    "symbol": "T",
+    "name": "AT&T"
+  },
+  {
+    "address": "0x95a1335e5acb6b0da544cf58c04c2d57cf028d80",
+    "symbol": "SPY",
+    "name": "SPDR S&P 500 ETF"
+  },
+  {
+    "address": "0xdbf3ae570a4daf8825fa8a550649a1805bacd6bf",
+    "symbol": "SLV",
+    "name": "iShares Silver Trust"
+  },
+  {
+    "address": "0x9338c846c0460e691f87a07b135600aa5de97f22",
+    "symbol": "SCHD",
+    "name": "Schwab US Dividend Equity ETF"
+  },
+  {
+    "address": "0x327df08935aa2d6d2764253b9d0b4ec8e585f290",
+    "symbol": "PEP",
+    "name": "PepsiCo"
+  },
+  {
+    "address": "0x25dadac522037cb62420f3887d90140b175d9e44",
+    "symbol": "NVDL",
+    "name": "GraniteShares ETF Trust GraniteShares 2x Long NVDA Daily ETF"
+  },
+  {
+    "address": "0xe61065749d2feda0698d3e947d64cdab19afac91",
+    "symbol": "NU",
+    "name": "Nu"
+  },
+  {
+    "address": "0x730e7e6f7a987881cb5c7ce6b7484ef9a313feee",
+    "symbol": "MSTZ",
+    "name": "T-Rex 2X Inverse MSTR Daily Target ETF"
+  },
+  {
+    "address": "0x0d9bcb590a3f0f4bcfadd291c10a2a50b608558e",
+    "symbol": "MSTY",
+    "name": "YieldMax MSTR Option Income Strategy ETF"
+  },
+  {
+    "address": "0xedc4ab4996f44592ad23df732c1779358a8d93f2",
+    "symbol": "LYFT",
+    "name": "Lyft"
+  },
+  {
+    "address": "0x55f732a31517864b707a958c7ef6024e334f5733",
+    "symbol": "LLY",
+    "name": "Eli Lilly"
+  },
+  {
+    "address": "0x6634fe73b0bb72ac1253da7916c83f16ba61a8ce",
+    "symbol": "HUM",
+    "name": "Humana"
+  },
+  {
+    "address": "0xb46a361295d18dbd7c20a8546c325426111c4b6a",
+    "symbol": "HD",
+    "name": "Home Depot"
+  },
+  {
+    "address": "0x7623435a36a573757040a362a1299ea93d3aa43f",
+    "symbol": "GLD",
+    "name": "SPDR Gold Trust"
+  },
+  {
+    "address": "0x8617952391e5c027803d6b69c67f55c3113f12dd",
+    "symbol": "FSLR",
+    "name": "First Solar"
+  },
+  {
+    "address": "0x63695745bc31efe7791e5256a61dc1b61932ec92",
+    "symbol": "FBTC",
+    "name": "Fidelity Wise Origin Bitcoin Fund"
+  },
+  {
+    "address": "0xa91a4c1258be0a9edce7ed7c09019aea62a27f9c",
+    "symbol": "DOCS",
+    "name": "Doximity"
+  },
+  {
+    "address": "0xe9cc44ef381f8d2a7677e946570d47cf42502f15",
+    "symbol": "BITU",
+    "name": "ProShares Ultra Bitcoin ETF"
+  },
+  {
+    "address": "0x4e6a6209e0f83e8eb138a1412fd013a9c3dc6b52",
+    "symbol": "BITI",
+    "name": "ProShares Short Bitcoin ETF"
+  },
+  {
+    "address": "0x6432176f6c36cfc311e339f068d7b6fd8f28d6ef",
+    "symbol": "AVGO",
+    "name": "Broadcom"
+  },
+  {
+    "address": "0x5bce9430833e835064cd9741733c808ddb7ca8ac",
+    "symbol": "ARKB",
+    "name": "ARK 21Shares Bitcoin ETF"
+  },
+  {
+    "address": "0xe73e3074227f4bd8de2fc97afcd583783f219a60",
+    "symbol": "TMUS",
+    "name": "T-Mobile"
+  },
+  {
+    "address": "0x1aea4fd88c8990d9f0ab993df1a93d25dbc2afaf",
+    "symbol": "SPXL",
+    "name": "Direxion Daily S&P 500 Bull 3x Shares"
+  },
+  {
+    "address": "0xdeaa82e1ffdf701c380d39b8ad6d6d44a37bc37d",
+    "symbol": "SMCX",
+    "name": "Tidal Trust II Defiance Daily Target 2X Long SMCI ETF"
+  },
+  {
+    "address": "0x572f7c10860f943b38ef5162e0c4be8d335009cb",
+    "symbol": "SMCI",
+    "name": "Super Micro Computer"
+  },
+  {
+    "address": "0xa6fd1421ec2fc291dd9b5f63d66681e837d42535",
+    "symbol": "RUN",
+    "name": "Sunrun"
+  },
+  {
+    "address": "0x9de884722a3ca675a006a1c4dc4f93fa23a1c434",
+    "symbol": "RKT",
+    "name": "Rocket Companies"
+  },
+  {
+    "address": "0xb5d82861d96f16115c5eb7c14f3883e996bb75da",
+    "symbol": "RDDT",
+    "name": "Reddit"
+  },
+  {
+    "address": "0x94bf50cc409b52d8c01e98f2d8f933617af76479",
+    "symbol": "QLD",
+    "name": "ProShares Ultra QQQ"
+  },
+  {
+    "address": "0xe5af9038f6aa63de88633e158a23ea8cd93a3783",
+    "symbol": "NFLX",
+    "name": "Netflix"
+  },
+  {
+    "address": "0x5d646d154bd66bb7f55e609371b5f8397f31345a",
+    "symbol": "KO",
+    "name": "Coca-Cola"
+  },
+  {
+    "address": "0x7767bdee1988f31996a255a8813bcd02b766f148",
+    "symbol": "JPM",
+    "name": "JPMorgan Chase"
+  },
+  {
+    "address": "0x10f255e0e852796a137c238428f0ad9ee0638e12",
+    "symbol": "HUT",
+    "name": "Hut 8 Corp"
+  },
+  {
+    "address": "0x35b56005423de939391d6a7596ac2baa51e2f795",
+    "symbol": "GE",
+    "name": "General Electric"
+  },
+  {
+    "address": "0x4db7fd0d10a617a45707a514a231e79e4bcb12a1",
+    "symbol": "DKNG",
+    "name": "DraftKings"
+  },
+  {
+    "address": "0xd2ca741550addc381a21076919b53cfed244580d",
+    "symbol": "COST",
+    "name": "Costco"
+  },
+  {
+    "address": "0x9a2a8c20f5fd0a84341bf6a093634ecafa1e9b86",
+    "symbol": "ANET",
+    "name": "Arista"
+  },
+  {
+    "address": "0xf8b74aadc932b5637139de87438faa667d7f241a",
+    "symbol": "XYZ",
+    "name": "Block"
+  },
+  {
+    "address": "0x43d5cd66aff7ddf3e734ef790e924b7dd59bc4b4",
+    "symbol": "VGT",
+    "name": "Vanguard Information Technology ETF"
+  },
+  {
+    "address": "0xb0bf53e66fe2602cf237e8688f63ba9a021778f5",
+    "symbol": "WMT",
+    "name": "Walmart"
+  },
+  {
+    "address": "0x896ba1a79f5592973326a41a6ba0ab145df7e81b",
+    "symbol": "UNH",
+    "name": "UnitedHealth"
+  },
+  {
+    "address": "0x68a0b6bcff6f52d0d41afd4499f425c3afae8969",
+    "symbol": "TNA",
+    "name": "Direxion Daily Small Cap Bull ETF"
+  },
+  {
+    "address": "0x93855c555f951c8c417b736199bd195a73c57bd7",
+    "symbol": "TLT",
+    "name": "iShares 20+ Year Treasury Bond ETF"
+  },
+  {
+    "address": "0x67cd47dede616de9adefa61bcbd05199bc57093f",
+    "symbol": "TEM",
+    "name": "Tempus AI"
+  },
+  {
+    "address": "0x1cafd03f452762bac4a8dac3df9c2642183bf3ba",
+    "symbol": "TECL",
+    "name": "Direxion Daily Technology Bull ETF"
+  },
+  {
+    "address": "0xdf831bb8ae94c547f92c90876710eec1c0a99173",
+    "symbol": "SRPT",
+    "name": "Sarepta Therapeutics"
+  },
+  {
+    "address": "0xad18b8d344ca1a38b008a7a2079374b031e99cdc",
+    "symbol": "SPXU",
+    "name": "ProShares UltraPro Short S&P 500 ETF"
+  },
+  {
+    "address": "0x04cc73d63a631e80300b99491c16a181731e51b0",
+    "symbol": "SPXS",
+    "name": "Daily S&P 500 Bear 3X"
+  },
+  {
+    "address": "0x4b65297e54036cf8d9f2e6ba84dfb20934ecf498",
+    "symbol": "SOFI",
+    "name": "SoFi Technologies"
+  },
+  {
+    "address": "0x25d3a662808583e115dc17734e7fcc917a67deaf",
+    "symbol": "SNOW",
+    "name": "Snowflake"
+  },
+  {
+    "address": "0x5143ed81acc6dd7f6f0cc0274222a104fb06a910",
+    "symbol": "SMH",
+    "name": "VanEck Semiconductor ETF"
+  },
+  {
+    "address": "0x0353d5702935f1f5066290f12674ce6df790d5a3",
+    "symbol": "SDS",
+    "name": "ProShares UltraShort S&P 500 ETF"
+  },
+  {
+    "address": "0x9c739d6596f9ca9eda3d9c5d19385a3e865d1c46",
+    "symbol": "SBUX",
+    "name": "Starbucks"
+  },
+  {
+    "address": "0xcdfa197b257d670fdb0f07a70d0cc8427e414fa3",
+    "symbol": "RIVN",
+    "name": "Rivian Automotive"
+  },
+  {
+    "address": "0x0e217f3304183a93f21de1b516af52c06a3abe1a",
+    "symbol": "PYPL",
+    "name": "PayPal"
+  },
+  {
+    "address": "0x4a65436b28fadf08bd9ddb2c3891391324acfce1",
+    "symbol": "PINS",
+    "name": "Pinterest"
+  },
+  {
+    "address": "0xd798fb9fcc5208fb935e974cd3f673b95c9ee69e",
+    "symbol": "NVDA",
+    "name": "NVIDIA"
+  },
+  {
+    "address": "0xc37f64d584130cc3bc434be53adffc402902f1f7",
+    "symbol": "NOW",
+    "name": "ServiceNow"
+  },
+  {
+    "address": "0x11496133b739ac157e1feb18987f89fbe2ece8f6",
+    "symbol": "NKE",
+    "name": "Nike"
+  },
+  {
+    "address": "0x33347ec37878f5c808d00e724d6fcce92ab55d91",
+    "symbol": "NCLH",
+    "name": "Norwegian Cruise Line"
+  },
+  {
+    "address": "0x5f92c171f5075fa2a02d56607d2dffb0451026a8",
+    "symbol": "NBIS",
+    "name": "Nebius Group"
+  },
+  {
+    "address": "0x2264f8c71bfa862b7133e83de9c19e0431663e6f",
+    "symbol": "MRNA",
+    "name": "Moderna"
+  },
+  {
+    "address": "0xb532e436744a157968ddcd240d510771d0e6a106",
+    "symbol": "MRK",
+    "name": "Merck"
+  },
+  {
+    "address": "0x41500d34e9710c840eeb5e0519ffc4205c6ee480",
+    "symbol": "MARA",
+    "name": "MARA Holdings"
+  },
+  {
+    "address": "0x9a57ffd6fb91bce9033f21d6b736cca8b82ea071",
+    "symbol": "LMT",
+    "name": "Lockheed"
+  },
+  {
+    "address": "0x1f969639465529c3c201c065bac7324702b65dba",
+    "symbol": "LABU",
+    "name": "Direxion Daily S&P Biotech Bull 3X Shares"
+  },
+  {
+    "address": "0x9db559b4291cea82c5b6aa7c7c6d09a6e8fa818e",
+    "symbol": "KWEB",
+    "name": "KraneShares CSI China Internet ETF"
+  },
+  {
+    "address": "0x1580a4c1a1d7922bb4684f01bf5ed15b7dcaed9f",
+    "symbol": "KOLD",
+    "name": "ProShares UltraShort Bloomberg Natural Gas"
+  },
+  {
+    "address": "0xcfb3061ec23cbf0a582dc8a32ed2e0e68712e00b",
+    "symbol": "KHC",
+    "name": "Kraft Foods"
+  },
+  {
+    "address": "0x726c3992434afd27c88c78931a39c6dd116f6033",
+    "symbol": "JEPI",
+    "name": "JPMorgan Equity Premium Income"
+  },
+  {
+    "address": "0x97b4fc0d0a1e8bac712200785bf63e65047964ae",
+    "symbol": "IWM",
+    "name": "iShares Russell 2000 ETF"
+  },
+  {
+    "address": "0x5d7f572b38e7b3ec372047e3380be447c6fb836b",
+    "symbol": "IAUM",
+    "name": "iShares Gold Trust Micro"
+  },
+  {
+    "address": "0x1e3b94a9edf78c068b4fac0a0033bb9030452260",
+    "symbol": "IAU",
+    "name": "iShares Gold Trust"
+  },
+  {
+    "address": "0xe9425973f8375e6fe912bb22718b233f6f617e66",
+    "symbol": "GAP",
+    "name": "Gap"
+  },
+  {
+    "address": "0x82f8dc2fa442d860945c31fdcb023265220a6cf5",
+    "symbol": "DKS",
+    "name": "Dicks Sporting Goods"
+  },
+  {
+    "address": "0x9f01ed59e7760b9dd291e0403084a8efb194ddce",
+    "symbol": "DAL",
+    "name": "Delta Air Lines"
+  },
+  {
+    "address": "0xc2b28b5427eeb305ce3cc8460bea751f832f2fcb",
+    "symbol": "CVS",
+    "name": "CVS"
+  },
+  {
+    "address": "0x5acce7178205867bcd49b4dd8a70a84f37e2663e",
+    "symbol": "CLF",
+    "name": "Cleveland-Cliffs"
+  },
+  {
+    "address": "0xd20971596f8594f0a29a71508eb186d4b9a71940",
+    "symbol": "CCL",
+    "name": "Carnival"
+  },
+  {
+    "address": "0x5ab1f753a4ec947fe27bda249f84635039cb9fc9",
+    "symbol": "BIL",
+    "name": "SPDR Bloomberg 1-3 Month T-Bill ETF"
+  },
+  {
+    "address": "0x7639de4f3d46a577963865956e901c81b4a5a3f3",
+    "symbol": "BA",
+    "name": "Boeing"
+  },
+  {
+    "address": "0xacef7497591d433aa8143b13071dc65ba52a7f90",
+    "symbol": "OUNZ",
+    "name": "VanEck Merk Gold ETF"
+  },
+  {
+    "address": "0xf62ea675fe7f1051215ffc01b3c8927d7c4b5725",
+    "symbol": "ZIM",
+    "name": "ZIM Integrated Shipping Services"
+  },
+  {
+    "address": "0xcbed8bd766af742f4820bf07060ba8b12b5194d9",
+    "symbol": "UPST",
+    "name": "Upstart"
+  },
+  {
+    "address": "0x1db11a31e8f677fd41e2574d9686c40fe25bf9f3",
+    "symbol": "SQQQ",
+    "name": "ProShares UltraPro Short QQQ"
+  },
+  {
+    "address": "0xc1c5d03a6c3458d71c20d008241bbc46d7ead7ea",
+    "symbol": "SPOT",
+    "name": "Spotify"
+  },
+  {
+    "address": "0x29c811435c057ed9d09a477638abf3d86729ebcd",
+    "symbol": "SMR",
+    "name": "NuScale Power"
+  },
+  {
+    "address": "0x9838f4cb186abc7f35c12e38414b24b9bc058c1a",
+    "symbol": "SGOV",
+    "name": "iShares 0-3 Month Treasury Bond"
+  },
+  {
+    "address": "0x503416c0b67ea0dcf6325df0d518d2734c75f184",
+    "symbol": "SBIT",
+    "name": "ProShares UltraShort Bitcoin ETF"
+  },
+  {
+    "address": "0x3044f4918bd91ae4f9f4fca8997b9141b0729a9f",
+    "symbol": "NVDY",
+    "name": "YieldMax NVDA Option Income Strategy ETF"
+  },
+  {
+    "address": "0xac266a150dbcbdb6ff93dac512607c6f3c4cddb1",
+    "symbol": "NET",
+    "name": "Cloudflare"
+  },
+  {
+    "address": "0x576b8b4765e43812199aa6b6042c71cd3e69d1ab",
+    "symbol": "MAGS",
+    "name": "Roundhill Magnificent Seven ETF"
+  },
+  {
+    "address": "0x103641f7a4f5f4c77cd0a87a3449894afb3de1be",
+    "symbol": "LABD",
+    "name": "Direxion Daily S&P Biotech Bear 3x Shares ETF"
+  },
+  {
+    "address": "0x08be264ad5a463566f55b70d63f42c5fb353540c",
+    "symbol": "KGC",
+    "name": "Kinross Gold"
+  },
+  {
+    "address": "0x07fc5790484a8378c8b25b2861338af6b69e4ea4",
+    "symbol": "JNJ",
+    "name": "Johnson & Johnson"
+  },
+  {
+    "address": "0x56a51a65be4feb98057586340326870c61c8b1c4",
+    "symbol": "IVV",
+    "name": "iShares Core S&P 500 ETF"
+  },
+  {
+    "address": "0xc42f2c18f304a7400267c91387478eed6ab9fa36",
+    "symbol": "IONQ",
+    "name": "IonQ"
+  },
+  {
+    "address": "0x260bdd1030a3355002c7845932c613acecf5e6e4",
+    "symbol": "INTC",
+    "name": "Intel"
+  },
+  {
+    "address": "0x3922ecf4e5d62564ec19fb333d69f1c162f0c085",
+    "symbol": "F",
+    "name": "Ford Motor"
+  },
+  {
+    "address": "0x25292bda41aaede8bbe17dda608934455258cda6",
+    "symbol": "ENPH",
+    "name": "Enphase Energy"
+  },
+  {
+    "address": "0x7e2631a63da9b72a903a2913dafd3705f2862702",
+    "symbol": "DIS",
+    "name": "Disney"
+  },
+  {
+    "address": "0x2c26783f426c9883466c59665b83b9cc7de12b22",
+    "symbol": "DELL",
+    "name": "Dell"
+  },
+  {
+    "address": "0x2ae339a9447dcc4b4edf8bcfcb66b5e72b31c27f",
+    "symbol": "CEG",
+    "name": "Constellation Energy"
+  },
+  {
+    "address": "0x1292593d0b507ced88f874448550290a404159d9",
+    "symbol": "CAVA",
+    "name": "CAVA"
+  },
+  {
+    "address": "0x30246c9bdb52d6966e0554ab9faa03e4f0723fe0",
+    "symbol": "IBIT",
+    "name": "iShares Bitcoin Trust ETF"
+  },
+  {
+    "address": "0xf689c8f6c4f561636750a938f4c44f62a3c74b1c",
+    "symbol": "BROS",
+    "name": "Dutch Bros"
+  },
+  {
+    "address": "0x8d5271f1e719c92935adfb6b84872574a963a740",
+    "symbol": "RBLX",
+    "name": "Roblox"
+  },
+  {
+    "address": "0x91a69454417d5e7fa132c75fcea5312defb9cf7c",
+    "symbol": "CONY",
+    "name": "YieldMax COIN Option Income Strategy ETF"
+  },
+  {
+    "address": "0x201929f36b3aa507001ef7a390e23284966b7202",
+    "symbol": "MU",
+    "name": "Micron Technology"
+  },
+  {
+    "address": "0x9ad26a772df5d1be715c6122b7e68a17a8b88e16",
+    "symbol": "DASH",
+    "name": "DoorDash"
+  },
+  {
+    "address": "0x043c1841e915a2dc175e3278f96a5deebeb6911a",
+    "symbol": "GOOGL",
+    "name": "Alphabet Class A"
+  },
+  {
+    "address": "0x51e0472d993a8a416fb3c051213365269664e473",
+    "symbol": "ABNB",
+    "name": "Airbnb"
+  },
+  {
+    "address": "0xd13c7aeb7b13105a59c8dac6e07d3f0b60b0fbb0",
+    "symbol": "UPS",
+    "name": "UPS"
+  },
+  {
+    "address": "0xf5e03573843b0cea1db57579f5a4ce313faa2faf",
+    "symbol": "demo token 1",
+    "name": "demo token 1"
+  },
+  {
+    "address": "0xc1753be9d4a7a9f7cade1cd010cb6c3b09e043fa",
+    "symbol": "demo token 1",
+    "name": "demo token 1"
+  },
+  {
+    "address": "0xc06558a7e9fd6823f37ff348c4dca8e08e652dc4",
+    "symbol": "TQQQ",
+    "name": "ProShares UltraPro QQQ"
+  },
+  {
+    "address": "0x6ae699845e2ab6bc930e8ec9cdbadd8150772d6e",
+    "symbol": "WEEK",
+    "name": "Roundhill Weekly T-Bill ETF"
+  },
+  {
+    "address": "0x019db453c782aca45ca7dd630c5a91ef45e8d753",
+    "symbol": "PLTR",
+    "name": "Palantir Technologies"
+  },
+  {
+    "address": "0x106d190967970b2d4003375456b4fe93dc856f26",
+    "symbol": "GOOG",
+    "name": "Alphabet Class C"
+  },
+  {
+    "address": "0x949d5d5ca6a31215aa9bfa84383d6909fda3855f",
+    "symbol": "MSTR",
+    "name": "MicroStrategy"
+  },
+  {
+    "address": "0x9b9c0b85e04e3500fb82278f88783d6c772258b4",
+    "symbol": "COIN",
+    "name": "Coinbase"
+  },
+  {
+    "address": "0x3d27f3b10f869eb161bb07d9a92977a35d7c079b",
+    "symbol": "CRWD",
+    "name": "CrowdStrike Holdings"
+  },
+  {
+    "address": "0xc5f5608dea75398f80906c49fccffbf402b699b1",
+    "symbol": "META",
+    "name": "Meta Platforms"
+  },
+  {
+    "address": "0x241d6f612ef5209c92a446e5ce05f680c4077c2b",
+    "symbol": "AMD",
+    "name": "AMD"
+  },
+  {
+    "address": "0x98602aed96587ea199fac7da5ca95527f180abb6",
+    "symbol": "GME",
+    "name": "GameStop"
+  },
+  {
+    "address": "0xc78d6a55457f075b429bca8f50b961019e0888a3",
+    "symbol": "AMZN",
+    "name": "Amazon"
+  },
+  {
+    "address": "0x1141b205e7f89ef2d322476e17dd14b0286ae263",
+    "symbol": "HOOD",
+    "name": "Robinhood Markets"
+  },
+  {
+    "address": "0x52ed905f3a5d624bdd95de9efab701d2860fbd62",
+    "symbol": "TSLA",
+    "name": "Tesla"
+  },
+  {
+    "address": "0x012c768e5162d5ed965d45935634efce705a57ac",
+    "symbol": "AAPL",
+    "name": "Apple"
+  }
+]

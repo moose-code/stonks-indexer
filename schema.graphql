@@ -1,0 +1,29 @@
+type ERC20Token_Approval {
+  id: ID!
+  owner: String!
+  spender: String!
+  value: BigInt!
+  token_id: String!
+}
+
+type ERC20Token_Transfer {
+  id: ID!
+  from: String!
+  to: String!
+  value: BigInt!
+  token_id: String!
+}
+
+type Token {
+  id: ID!
+  chain_id: Int!
+  address: String!
+  symbol: String!
+  name: String!
+  transfers_count: BigInt!
+  approvals_count: BigInt!
+  transfer_volume: BigInt!
+  last_transfer_at: BigInt
+  created_at: BigInt!
+  updated_at: BigInt!
+}
